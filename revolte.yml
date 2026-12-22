@@ -1,0 +1,11 @@
+revolte:
+  version: '1.0'
+  project: Trial
+  appName: First app
+  env:
+    qa:
+      branch: main
+    staging:
+      branch: main
+    production:
+      branch: main
